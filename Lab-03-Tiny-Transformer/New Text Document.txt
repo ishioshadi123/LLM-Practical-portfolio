@@ -1,0 +1,18 @@
+Conclusion
+A Tiny Transformer language model was successfully trained on the TinyStories dataset using character-level tokenization.
+The baseline model learned meaningful language patterns and achieved a validation loss of 1.4099.
+Experiment 1 showed that reducing model capacity decreases performance while lowering computational requirements.
+Experiment 2 demonstrated that increasing context length alone is insufficient to improve language generation quality.
+Experiment 3 achieved substantial gains by increasing embedding size, attention heads, and feed-forward network dimensions.
+Experiment 4 produced the best overall results by combining larger representations with deeper Transformer layers.
+The best model achieved a validation loss of 1.1207 and a perplexity of 3.0669.
+Larger Transformer architectures generated more coherent and meaningful stories.
+Experiment 4 was selected as the final model and saved for future inference and deployment.
+
+
+
+
+
+## Conclusion
+
+This laboratory demonstrated the complete workflow of building a character-level Transformer language model. Beginning with raw text data, the model was trained to predict the next character in a sequence and generate story-like text. Experimental results showed that increasing model size, context length, and Transformer depth significantly improved performance, with Experiment 4 producing the best validation loss (1.1207) and lowest perplexity (3.0669).
