@@ -1,12 +1,51 @@
 # Lab sheet 06 - Building a Tool-Using AI Agent with Ollama
 
+- Objective - To build AI agents from scratch using LLM with Ollama and LangChain
+  <br>
+
+```text
+This pipeline is executed in VS code
+
+```
+
 - Four different tasks are completed in seperate python files
   - Part A - A1_calculator_agent.py and A2_multi_tool.py
   - Part B - B_memory_agent.py
   - Part C - C_rag_agent.py
   - Part D - D_agent_google_api.py
 
-- Objective - To build AI agents from scratch using LLM with Ollama and LangChain
+## How to run
+
+1. Part A
+
+```powershell
+python A1_calculator_agent.py
+```
+
+```powershell
+python A2_multi_tool.py
+```
+
+2. Part B
+
+```powershell
+python B_memory_agent.py
+```
+
+3. Part C
+
+```powershell
+# Activate vitual env
+.\rag_env\Scripts\Activate.ps1
+
+python C_rag_agent.py
+```
+
+4. Part D
+
+```powershell
+python D_agent_google_api.py
+```
 
 ## Part A – Building a Calculator Agent
 
@@ -46,23 +85,52 @@ Implementation process:
 ### A2_multi_tool.py
 
 - Included tools and results:
-  - calculator - calculator
+  - calculator - calculator<br>
+    <br>
     ![alt text](screenshots/A2_multi/cal.png)
 
-  - date and time - get_datetime()
+    ***
+
+    <br>
+
+  - date and time - get_datetime()<br>
+    <br>
     ![alt text](screenshots/A2_multi/date.png)
 
-  - notepad - open_notepad()
+    ***
+
+    <br>
+
+  - notepad - open_notepad()<br>
+    <br>
     ![alt text](screenshots/A2_multi/notepad.png)
 
-  - file search - search_file()
+    ***
+
+    <br>
+
+  - file search - search_file()<br>
+    <br>
     ![alt text](screenshots/A2_multi/search.png)
 
-  - file create - create_file()
+    ***
+
+    <br>
+
+  - file create - create_file() <br>
+    <br>
     ![alt text](screenshots/A2_multi/create.png)
 
-  - system information - system_info()
-    ![alt text](screenshots/A2_multi/spec.png)
+    ***
+
+    <br>
+
+  - system information - system_info() <br>
+
+    <br>
+  ![alt text](screenshots/A2_multi/spec.png)
+
+    ***
 
 ## Part B - Give your AI Agent Memory
 

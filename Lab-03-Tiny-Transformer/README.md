@@ -2,7 +2,10 @@
 
 ## Objective: Understand how transformer based kanguage models are built & trained from scratch
 
-This pipeline was execute in google colab
+```text
+This pipeline is executed in Colab
+
+```
 
 ## What the pipeline include:
 
@@ -98,7 +101,7 @@ Configuration:
 
 - Training loss reduces with epochs
 - Validation loss also decreased
-- No overfitting
+- No signs of overfit
 
 Below is the training and validation loss curve
 ![alt text](screenshots/image-6.png)
@@ -112,7 +115,7 @@ Below is the training and validation loss curve
 ![alt text](screenshots/image-7.png)
 
 - Lower validation loss --> better next token prediction
-- 4.10 Perplexity --> model learned meaningful language patterns
+- 4.10 Perplexity --> model learned character level language patterns
 
 ---
 
@@ -194,38 +197,48 @@ Once upon a time pup and the sorry and she wanted to hom small nise that saw the
 #### Output:
 
 ```text
-Epoch 01/20 | train=2.9653 | val=2.5061
-Epoch 02/20 | train=2.4577 | val=2.3796
-Epoch 03/20 | train=2.3826 | val=2.3252
-Epoch 04/20 | train=2.3376 | val=2.2800
-Epoch 05/20 | train=2.2863 | val=2.2093
-Epoch 06/20 | train=2.2264 | val=2.1440
-Epoch 07/20 | train=2.1598 | val=2.0533
-Epoch 08/20 | train=2.0864 | val=1.9696
-Epoch 09/20 | train=2.0195 | val=1.8972
-Epoch 10/20 | train=1.9697 | val=1.8413
-Epoch 11/20 | train=1.9275 | val=1.7992
-Epoch 12/20 | train=1.8926 | val=1.7671
-Epoch 13/20 | train=1.8655 | val=1.7364
-Epoch 14/20 | train=1.8363 | val=1.7238
-Epoch 15/20 | train=1.8108 | val=1.6703
-Epoch 16/20 | train=1.7970 | val=1.6574
-Epoch 17/20 | train=1.7724 | val=1.6416
-Epoch 18/20 | train=1.7510 | val=1.5987
-Epoch 19/20 | train=1.7392 | val=1.5813
-Epoch 20/20 | train=1.7173 | val=1.5699
+Epoch 01/30 | train=2.9653 | val=2.5061
+Epoch 02/30 | train=2.4577 | val=2.3796
+Epoch 03/30 | train=2.3826 | val=2.3252
+Epoch 04/30 | train=2.3376 | val=2.2800
+Epoch 05/30 | train=2.2863 | val=2.2093
+Epoch 06/30 | train=2.2264 | val=2.1440
+Epoch 07/30 | train=2.1598 | val=2.0533
+Epoch 08/30 | train=2.0864 | val=1.9696
+Epoch 09/30 | train=2.0195 | val=1.8972
+Epoch 10/30 | train=1.9697 | val=1.8413
+Epoch 11/30 | train=1.9275 | val=1.7992
+Epoch 12/30 | train=1.8926 | val=1.7671
+Epoch 13/30 | train=1.8655 | val=1.7364
+Epoch 14/30 | train=1.8363 | val=1.7238
+Epoch 15/30 | train=1.8108 | val=1.6703
+Epoch 16/30 | train=1.7970 | val=1.6574
+Epoch 17/30 | train=1.7724 | val=1.6416
+Epoch 18/30 | train=1.7510 | val=1.5987
+Epoch 19/30 | train=1.7392 | val=1.5813
+Epoch 20/30 | train=1.7173 | val=1.5699
+Epoch 21/30 | train=1.7058 | val=1.5545
+Epoch 22/30 | train=1.6872 | val=1.5445
+Epoch 23/30 | train=1.6768 | val=1.5138
+Epoch 24/30 | train=1.6655 | val=1.5104
+Epoch 25/30 | train=1.6532 | val=1.5069
+Epoch 26/30 | train=1.6488 | val=1.5076
+Epoch 27/30 | train=1.6329 | val=1.4863
+Epoch 28/30 | train=1.6348 | val=1.4580
+Epoch 29/30 | train=1.6231 | val=1.4647
+Epoch 30/30 | train=1.6182 | val=1.4598
 
 ============================================================
 Experiment Summary
 ============================================================
-Train Loss:      1.7173
-Validation Loss: 1.5699
-Perplexity:      4.8059
+Train Loss:      1.6182
+Validation Loss: 1.4598
+Perplexity:      4.3051
 Parameters:      87,649
 
-Generated Sample:
+Generated sample
 
-Once upon a time and the was a stare and with the fell. She little frienday was and and the big the was to the so king and sud the cand it. They she was kice. She par
+Once upon a time, the a box dog. They day on of the sto bown the could of happy happy. They day and for many and dog a bout help and wave. She she said, "We to boy on
 ```
 
 ### Experiment 03
@@ -235,40 +248,48 @@ Once upon a time and the was a stare and with the fell. She little frienday was 
 #### Output:
 
 ```text
-Epoch 01/20 | train=2.6302 | val=2.3470
-Epoch 02/20 | train=2.3071 | val=2.1944
-Epoch 03/20 | train=2.1156 | val=1.9372
-Epoch 04/20 | train=1.9412 | val=1.7928
-Epoch 05/20 | train=1.8287 | val=1.6877
-Epoch 06/20 | train=1.7462 | val=1.5913
-Epoch 07/20 | train=1.6787 | val=1.5483
-Epoch 08/20 | train=1.6278 | val=1.4976
-Epoch 09/20 | train=1.5750 | val=1.4400
-Epoch 10/20 | train=1.5472 | val=1.4097
-Epoch 11/20 | train=1.5193 | val=1.3902
-Epoch 12/20 | train=1.4936 | val=1.3531
-Epoch 13/20 | train=1.4669 | val=1.3240
-Epoch 14/20 | train=1.4481 | val=1.2944
-Epoch 15/20 | train=1.4326 | val=1.2908
-Epoch 16/20 | train=1.4166 | val=1.2702
-Epoch 17/20 | train=1.3912 | val=1.2661
-Epoch 18/20 | train=1.3866 | val=1.2454
-Epoch 19/20 | train=1.3794 | val=1.2347
-Epoch 20/20 | train=1.3556 | val=1.2204
+Epoch 01/30 | train=2.6222 | val=2.3405
+Epoch 02/30 | train=2.3129 | val=2.2097
+Epoch 03/30 | train=2.1381 | val=1.9586
+Epoch 04/30 | train=1.9566 | val=1.7986
+Epoch 05/30 | train=1.8373 | val=1.6850
+Epoch 06/30 | train=1.7508 | val=1.5920
+Epoch 07/30 | train=1.6828 | val=1.5249
+Epoch 08/30 | train=1.6277 | val=1.4678
+Epoch 09/30 | train=1.5808 | val=1.4314
+Epoch 10/30 | train=1.5470 | val=1.3994
+Epoch 11/30 | train=1.5212 | val=1.3749
+Epoch 12/30 | train=1.4948 | val=1.3492
+Epoch 13/30 | train=1.4770 | val=1.3254
+Epoch 14/30 | train=1.4521 | val=1.3058
+Epoch 15/30 | train=1.4313 | val=1.2908
+Epoch 16/30 | train=1.4168 | val=1.2771
+Epoch 17/30 | train=1.4007 | val=1.2627
+Epoch 18/30 | train=1.3885 | val=1.2445
+Epoch 19/30 | train=1.3682 | val=1.2468
+Epoch 20/30 | train=1.3645 | val=1.2301
+Epoch 21/30 | train=1.3556 | val=1.2170
+Epoch 22/30 | train=1.3373 | val=1.2070
+Epoch 23/30 | train=1.3253 | val=1.1695
+Epoch 24/30 | train=1.3195 | val=1.1729
+Epoch 25/30 | train=1.3116 | val=1.1786
+Epoch 26/30 | train=1.3081 | val=1.1694
+Epoch 27/30 | train=1.3012 | val=1.1457
+Epoch 28/30 | train=1.2972 | val=1.1640
+Epoch 29/30 | train=1.2862 | val=1.1363
+Epoch 30/30 | train=1.2802 | val=1.1353
 
 ============================================================
 Experiment Summary
 ============================================================
-Train Loss:      1.3556
-Validation Loss: 1.2204
-Perplexity:      3.3887
+Train Loss:      1.2802
+Validation Loss: 1.1353
+Perplexity:      3.1122
 Parameters:      437,857
 
-Generated Sample:
+Generated sample
 
-Once upon a time thought and started to play with his playing enjoyes.
-
-She ran was very so special and saw a big mean too. He help and play with his finds. He said
+Once upon a time, there was a big big him. He took at her beautiful and saw a big baffer to the right always and tree came to fix. She said, "We're you can toys, I pl
 ```
 
 ### Experiment 04
@@ -278,38 +299,52 @@ She ran was very so special and saw a big mean too. He help and play with his fi
 #### Output:
 
 ```text
-Epoch 01/20 | train=2.5930 | val=2.3237
-Epoch 02/20 | train=2.2708 | val=2.1164
-Epoch 03/20 | train=2.0513 | val=1.8585
-Epoch 04/20 | train=1.8448 | val=1.6765
-Epoch 05/20 | train=1.7121 | val=1.5440
-Epoch 06/20 | train=1.6192 | val=1.4587
-Epoch 07/20 | train=1.5446 | val=1.4034
-Epoch 08/20 | train=1.4940 | val=1.3352
-Epoch 09/20 | train=1.4544 | val=1.3016
-Epoch 10/20 | train=1.4175 | val=1.2704
-Epoch 11/20 | train=1.3912 | val=1.2613
-Epoch 12/20 | train=1.3666 | val=1.2169
-Epoch 13/20 | train=1.3360 | val=1.2053
-Epoch 14/20 | train=1.3216 | val=1.1893
-Epoch 15/20 | train=1.3116 | val=1.1747
-Epoch 16/20 | train=1.2891 | val=1.1718
-Epoch 17/20 | train=1.2728 | val=1.1460
-Epoch 18/20 | train=1.2604 | val=1.1358
-Epoch 19/20 | train=1.2547 | val=1.1243
-Epoch 20/20 | train=1.2464 | val=1.1207
+Epoch 01/30 | train=2.5957 | val=2.3166
+Epoch 02/30 | train=2.2719 | val=2.1277
+Epoch 03/30 | train=2.0368 | val=1.8374
+Epoch 04/30 | train=1.8400 | val=1.6508
+Epoch 05/30 | train=1.7015 | val=1.5429
+Epoch 06/30 | train=1.6135 | val=1.4796
+Epoch 07/30 | train=1.5434 | val=1.3893
+Epoch 08/30 | train=1.4866 | val=1.3454
+Epoch 09/30 | train=1.4523 | val=1.2960
+Epoch 10/30 | train=1.4150 | val=1.2637
+Epoch 11/30 | train=1.3859 | val=1.2461
+Epoch 12/30 | train=1.3590 | val=1.2129
+Epoch 13/30 | train=1.3452 | val=1.2012
+Epoch 14/30 | train=1.3153 | val=1.1793
+Epoch 15/30 | train=1.2998 | val=1.1773
+Epoch 16/30 | train=1.2879 | val=1.1417
+Epoch 17/30 | train=1.2742 | val=1.1420
+Epoch 18/30 | train=1.2666 | val=1.1288
+Epoch 19/30 | train=1.2529 | val=1.1221
+Epoch 20/30 | train=1.2410 | val=1.1083
+Epoch 21/30 | train=1.2325 | val=1.1024
+Epoch 22/30 | train=1.2219 | val=1.0936
+Epoch 23/30 | train=1.2195 | val=1.0863
+Epoch 24/30 | train=1.2007 | val=1.0819
+Epoch 25/30 | train=1.1996 | val=1.0694
+Epoch 26/30 | train=1.1869 | val=1.0591
+Epoch 27/30 | train=1.1857 | val=1.0616
+Epoch 28/30 | train=1.1850 | val=1.0563
+Epoch 29/30 | train=1.1779 | val=1.0536
+Epoch 30/30 | train=1.1600 | val=1.0382
 
 ============================================================
 Experiment Summary
 ============================================================
-Train Loss:      1.2464
-Validation Loss: 1.1207
-Perplexity:      3.0669
+Train Loss:      1.1600
+Validation Loss: 1.0382
+Perplexity:      2.8240
 Parameters:      834,401
 
-Generated Sample:
+Generated sample
 
-Once upon a time there was a big great and grandpa around parents. She thought it was a rabbit and said, "I pick you can play out the colorful of the garden. It was a
+Once upon a time, there was a little girl named Lily. She loved to stop and she wanted to make it around the sky. She loved to drive and her mom took a little time th
+```
+
+```text
+For individual comparison of the above 4 experimenrs refer the markdowns mentioned at the bottom of the relevant notebook
 ```
 
 ## Comaprison
@@ -318,9 +353,9 @@ Once upon a time there was a big great and grandpa around parents. She thought i
 | ------------ | --------------- | ---------- |
 | Baseline     | 1.4099          | 4.0954     |
 | Experiment 1 | 1.4663          | 4.3333     |
-| Experiment 2 | 1.5699          | 4.8059     |
-| Experiment 3 | 1.2204          | 3.3887     |
-| Experiment 4 | 1.1207          | 3.0669     |
+| Experiment 2 | 1.4598          | 4.3051     |
+| Experiment 3 | 1.1353          | 3.1122     |
+| Experiment 4 | 1.0382          | 2.8240     |
 
 - Increased model capacity lead to performance and generated text improvement.
 - Best performing model is from experiment 4
@@ -329,6 +364,11 @@ Once upon a time there was a big great and grandpa around parents. She thought i
 
 Best performing model (experiment 4) was saved in a checkpoint allowing to be reloaded.
 ![alt text](screenshots/image-12.png)
+
+
+## Gradio chat output
+![alt text](screenshots/gradio_output.png)
+
 
 ## Transformer mechanism used:
 
@@ -360,12 +400,26 @@ larger embedding size and extra transformer layers, improved learning and genera
 
 # Observations
 
-- Increasing model size improved learning
-- Perplexity reduced as model complexity increased
-- Generated stories got more coherant in larger models although not fully accurate
+- Reducing feed-forward dimensions reduced model performance and complexity
+- Increasing embedding dimensions,attention heads feed forward size and context window resulted in learning and performance improvements of the model
+- Further, increasing model depth from 2 to 4 layers enhanced the performance
+- Model performance improved with increasing model capacity, indicating baseline model was likely under parameterized
+- 4th experiment achieved the best validation loss and lowest perplexity and improved text generation.
 
 # Learning outcomes
 
 - Performing tokenization
 - Constucting transformer architecture using PyTorch
 - Training models using next token prediction
+- Changing parameters have a direct impact on model's learning capabilities
+
+# Conclusion
+
+This lab sheet demonstrates the full workflow of building character level transformer language model. Starting with raw text, model was trained to predict next character in sequence and generate story like texts
+
+- Baseline model learned basic language patterns and achieved validation loss of 1.4099
+- Experiment 01 reduced model capacity resulting the performance to degarde and a validation loss of 1.4663
+- Experiment 2 increased context length, resulting a validation loss of 1.4598. This indicates a slight improvement in performance
+- Experiment 3 achived better results by increasing embedding size, attention heads and feed-forward network dimension
+- Finally, experimnet 4 achived the best overall perfomance, with validation loss of 1.0382 and perplexity of 2.8240. This architecture was able to generate more meaningful stories compared to previous experiments
+- As a result, experiment 4 was selected as final model and saved.

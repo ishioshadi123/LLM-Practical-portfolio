@@ -2,7 +2,10 @@
 
 ## Objective: Understand how PEFT is applied to a LLM to provide domain specific knowlege
 
-This pipeline was execute in google colab
+```text
+This pipeline is executed in Google colab
+
+```
 
 ## What the pipeline include:
 
@@ -81,8 +84,10 @@ Why is it suitable?
 ## Supervised fine tuning - SFT
 
 - Fine tuning performed using Hugging face SFTTrainer
-- Training loss:
+- Training loss:<br>
+
   ![alt text](screenshots/image-11.png)
+  
 - Stable reduction of loss indicates - model is successfully learning patterns
 
 ---
@@ -111,7 +116,7 @@ Why is it suitable?
 ## Observation
 
 - LoRA was able to reduce training parameter count
-- Only 0.88% of paarameters were updated during training
+- Only 0.88% of parameters were updated during training
 - Training loss steadily decreased
 - Fine tuned model generated domain specific responses while original model generated more generalized answers
 - BLEU score increased from 0.62 to 2.17 after training
@@ -121,5 +126,5 @@ Why is it suitable?
 ## Learning outcome
 
 - To apply PEFT using LoRA
-- COnfigure and train using SFTTrainer
+- Configure and train using SFTTrainer
 - The strength and limiations of fine tuning

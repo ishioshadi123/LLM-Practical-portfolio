@@ -6,18 +6,19 @@
 - ingest.py - Ingestion pipeline
 - rag_pipeline.py - Build context from retrieved chunks & gen responses
 - group_activity_RAG.py - BM25 index, vector search, RRF fusion, reranker
+  <br>
 
-chroma_db
-data
-eval/
-rag_env
+- chroma_db - vector database of RAG
+- data/ - store pdf used by RAG
+- eval/ - evaluation pipeline
+- rag_env - virtual environment used
+- requirements.txt
 
 ## How to run
 
 ```powershell
-cd "D:\RAG Architecture"
 
-# Activate the project environment
+# Activate vitual env
 .\rag_env\Scripts\Activate.ps1
 
 # One-time dependency (already installed)
@@ -33,8 +34,7 @@ streamlit run app.py
 
 ## Objective - To improve basic university RAG to an advanced RAG
 
-- Basic RAG - developed using Python, LangChain, ChromaDB, Ollama, and Streamlit. fixed-size text chunking, dense vector retrieval,
-  and a top-k similarity search mechanism.
+- Basic RAG - developed using Python, LangChain, ChromaDB, Ollama, Streamlit, fixed-size text chunking, dense vector retrieval, and a top-k similarity search mechanism.
 
 - Advanced RAG - supports uploading university
   PDF documents and answering questions using retrieved document content
@@ -43,10 +43,10 @@ Addressing the limitations of Basic RAG, hybrid RAG was designed & evaluated usi
 
 - Dense vector retrieval
 - BM25 lexical retrieval
-- RRF
+- RRF (Reciprocal rank fusion)
 - Cross encode reranking
 
-## System architecture
+# System architecture
 
 ## Tech stack
 
@@ -134,18 +134,33 @@ University assistant basic RAG that can :
 
 ## Evaluation - evaluate.py
 
+```powershell
+
+# Activate vitual env
+.\rag_env\Scripts\Activate.ps1
+
+# Run evaluation
+python eval\evaluate.py
+```
+
 Seperate eval folder created.
 
 - eval/questions.json - evaluation set including 25 questions with gold pages and answer keywords
+  <br>
+
   ![alt text](screenshots/image3.png)
 
 - eval/evaluate.py - run all modes over test set
+  <br>
+
   ![alt text](screenshots/eval_6.png)
 
 - eval/results.json - outputs of evaluate.py
-  ![alt text](image2.png)
+  <br>
 
-- Evaluation set - independant text set with 25 related questions
+  ![alt text](screenshots/image2.png)
+
+- Evaluation set - independant test set with 25 related questions
 - Each question have - ground truth pages/ expected keywords/ refrence evidence
 
 ## Retrieval metrics

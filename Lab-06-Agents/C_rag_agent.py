@@ -20,7 +20,7 @@ from rag_pipeline import ask_university
 
 
 base_dir= Path(__file__).resolve().parent
-db= base_dir/"agent_memory.db"
+db= base_dir/"agent_memo.db"
 model="llama3.2:3b"
 
 
