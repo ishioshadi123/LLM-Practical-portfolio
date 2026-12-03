@@ -1,4 +1,4 @@
-## Lab 01 - Activity Outcomes
+# Activity Outcomes
 
 1. Activity Overview
 

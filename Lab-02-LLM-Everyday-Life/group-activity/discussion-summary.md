@@ -1,4 +1,4 @@
-# Lab 02 – Group Discussion Summary
+# Group Discussion Summary
 
 1.  Introduction
 
